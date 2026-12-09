@@ -29,16 +29,7 @@ export function Method() {
           ))}
         </tbody>
       </table>
-      <p className="fine">Min and max are recalculated across every project on the list, mock ones included, the same way the Excel model works, so an extreme project shifts the scale for everyone. Not scored: region, Year-1 unit forecast and product area.</p>
     </section>
   );
 }
 
-export function Footer() {
-  return (
-    <footer className="wrap site-footer">
-      <span>Interview case tool by Alex Li, NPI Service Readiness case.</span>
-      <span>Data: the 18-project case dataset. Projects tagged Mock are hypothetical. Not an official company website.</span>
-    </footer>
-  );
-}

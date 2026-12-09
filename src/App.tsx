@@ -8,7 +8,7 @@ import { Controls } from "./components/Controls";
 import { RankingTable } from "./components/RankingTable";
 import { Breakdown } from "./components/Breakdown";
 import { ProjectForm } from "./components/ProjectForm";
-import { Method, Footer } from "./components/Method";
+import { Method } from "./components/Method";
 import { Modal } from "./components/Modal";
 
 type Dialog = { kind: "none" } | { kind: "form"; id?: string } | { kind: "bd"; id: string };
@@ -51,7 +51,6 @@ export default function App() {
         </div>
         <Method />
       </main>
-      <Footer />
 
       <Modal open={dlg.kind === "form"} onClose={close} labelledBy="form-title">
         {dlg.kind === "form" && (

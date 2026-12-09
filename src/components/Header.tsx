@@ -5,9 +5,6 @@ export function Header({ query, onQuery, date }: Props) {
     <header className="site-header">
       <div className="wrap header-row">
         <a className="logo" href="#top" aria-label="NPI Readiness Prioritizer home">
-          <span className="logo-mark" aria-hidden="true">
-            <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#e90029" /><path d="M5 17h5l3-8 4 15 3-9 2 2h5" fill="none" stroke="#fff" strokeWidth="2.2" strokeLinejoin="round" strokeLinecap="round" /></svg>
-          </span>
           <span className="logo-text">NPI Readiness Prioritizer</span>
         </a>
         <nav className="header-nav" aria-label="Sections">

@@ -16,6 +16,6 @@ A Vite + React + TypeScript single-page app that reproduces Alex Li's NPI Servic
 - Readiness (`cal`, `rep`) is stored as a fraction (0.3), shown and entered as a percent (30).
 - Decision date default is 2026-12-07.
 - Never use em dashes in UI copy or docs; use commas, colons or parentheses.
-- Keep the site's own mark and original illustration. Don't add another company's logo, wordmark or product photos.
+- Don't add another company's logo, wordmark, product photos or instrument illustrations.
 - Theme colors and the font are CSS variables at the top of `src/styles.css`.
 - localStorage key is `npi-prioritizer-v1`; if the `Project` shape changes, migrate saved data in `src/lib/storage.ts` instead of breaking it.

@@ -1,6 +1,5 @@
 import type { Result } from "../lib/types";
 import { money, one, pct } from "../lib/format";
-import { Instrument } from "./Instrument";
 
 interface Props { res: Result; capsOn: boolean; onAdd: () => void; onOpen: (id: string) => void }
 
@@ -26,14 +25,13 @@ export function Hero({ res, capsOn, onAdd, onOpen }: Props) {
               <a className="link" href="#method">How the score works</a>
             </div>
           </div>
-          <Instrument />
         </div>
       </section>
 
       <section className="wrap picks-section" id="top5">
         <div className="section-head">
           <h2>Recommended five</h2>
-          <p>{capsOn ? "Budget caps on: picks go down the ranking and skip projects that would break a cap." : "Ranked by score, no budget caps."}</p>
+          {capsOn && <p>Budget caps on: picks go down the ranking and skip projects that would break a cap.</p>}
         </div>
         {picks.length === 0 ? <p className="empty">No project fits the caps. Raise a cap to see picks.</p> : (
           <ol className="picks">
